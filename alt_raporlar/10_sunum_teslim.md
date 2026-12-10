@@ -17,3 +17,16 @@
   10. Bulgular, sınırlar ve "neye güvenmiyoruz" (10 madde)
   - Sonda: grup içi iş bölümü notu, yapay zekâ kullanım notu, kaynaklar, teslim dosyaları.
 - Yönergede rapor için sayfa sınırı yok; yalnızca Adım 1 için "yarım sayfa" yazıyor.
+
+### Birleşik defter (11.12.2026, karar K25'in uygulanması)
+- İki defter tek teslim defterinde birleştirildi: `notebooks/BSM429_e1_Proje.ipynb` (133 hücre; üretici `notebooks/build_nb_birlesik.py`). **Bölüm A** = Adım 1–2 (başlıklar A0–A11), **Bölüm B** = Adım 3–9 (başlıklar B0–B38). Bölüm B veriyi ham hâlinden yeniden okur; Bölüm A'daki hiçbir sonuç model kurulumunda kullanılmaz.
+- Bölüm A'daki "karar bekliyor" işaretleri (🔶) verilen kararlarla değiştirildi (K11, K14, K17, K18, K20).
+- Colab uyumu için: grafik klasörü yoksa oluşturulur; yerel veri dosyası yoksa veri UCI'dan okunur.
+- Defter baştan sona hatasız çalıştırıldı (yerel ortam). Ayrıca yerel veri dosyası olmayan ayrı bir klasörde, en yeni kütüphanelerle (scikit-learn 1.10.0, pandas 3.1.2, numpy 2.5.5) çalıştırıldı: hata yok, veri UCI'dan okundu ve tüm çıktılar yerel çalıştırmayla birebir aynı. (Yalnızca scikit-learn 1.10'un `C` parametresi için ileriye dönük bir uyarısı görüldü.)
+
+### GitHub deposu (11.12.2026)
+- Depo: https://github.com/SelimAltn/BSM429-e1-kredi-skorlama — şimdilik **özel** (K10).
+- Depoya girenler: defterler ve üretici betikler, veri, alt raporlar, karar kaydı, grafikler, Power BI dosyaları, rapor, `README.md`.
+- Depoya girmeyenler (`.gitignore`): kişisel çalışma notları, ders notları ve yönerge PDF'i, onay e-postası görüntüsü, Arapça açıklama rehberleri.
+- Colab bağlantısı (depo herkese açık olunca çalışır): https://colab.research.google.com/github/SelimAltn/BSM429-e1-kredi-skorlama/blob/main/notebooks/BSM429_e1_Proje.ipynb
+- Rapordaki teslim dosyaları tablosu ve defter bölüm göndermeleri birleşik deftere göre güncellendi.

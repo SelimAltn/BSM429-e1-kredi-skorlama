@@ -86,6 +86,8 @@ def P(s, hiza=None, boyut=None, italik=False, sonra=None):
     p = metin_ekle(doc.add_paragraph(), s, boyut, italik)
     if hiza == "orta":
         p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    elif hiza == "sol":
+        p.alignment = WD_ALIGN_PARAGRAPH.LEFT
     else:
         p.alignment = WD_ALIGN_PARAGRAPH.JUSTIFY
     if sonra is not None:
@@ -291,7 +293,7 @@ T(["Boyut", "Değerlendirme"],
 
 # ================================================================ 3
 H1("3. Ön işleme")
-P("Bu bölümdeki her adım bir karara dayanır; her kararın yanında neden o seçeneğin seçildiği ve diğerlerinin neden seçilmediği yazılmıştır. Ön işleme kodu ikinci defterdedir ve tamamı scikit-learn `Pipeline` / `ColumnTransformer` içindedir.".replace("`", ""))
+P("Bu bölümdeki her adım bir karara dayanır; her kararın yanında neden o seçeneğin seçildiği ve diğerlerinin neden seçilmediği yazılmıştır. Ön işleme kodu defterin B bölümündedir ve tamamı scikit-learn `Pipeline` / `ColumnTransformer` içindedir.".replace("`", ""))
 H2("3.1 Eksik değer envanteri ve kararı")
 T(["Kılık", "Sayı", "Oran"],
   [["Boş hücre (NaN)", "0", "%0"], ["Sayısal sütunlarda sıfır değer", "0", "%0"], ["Nöbetçi değer (−1, 999 vb.)", "0", "%0"],
@@ -338,7 +340,7 @@ M(["**Hesap durumu en belirgin ayrımı yapıyor:** kötü oranı ‘< 0 DM’ g
 # ================================================================ 5
 H1("5. Sınıflandırma")
 H2("5.1 Model seçimi")
-P("**Karar:** **Karar ağacı** ve **lojistik regresyon**. **Gerekçe:** Veri tablo biçimindedir (seyrek metin değil), sayısal ve kategorik sütunlar karışıktır. İki model de her başvuru için bir **olasılık** üretir; e1'in eşik taraması bu olasılığa dayanır. İkisi de açıklanabilirdir: ağaç her dalı bir kural cümlesine, lojistik regresyon her özelliği bir risk yönüne ve büyüklüğüne çevirir. Karar ağacı dersin kapsamındadır (Hafta 6–7); lojistik regresyon Hafta 1–10 notlarında işlenmedi, ancak yönerge açıklanabilir model için lojistik regresyon katsayılarını açıkça anar; modelin çalışma biçimi defterde (bölüm 10) açıklandı. **Neden diğerleri değil:** Naive Bayes sütunları bağımsız varsayar (süre–tutar 0,62); rastgele ormanın red gerekçesi üretmesi zordur; SVM ve yapay sinir ağı ders kapsamı dışındadır.")
+P("**Karar:** **Karar ağacı** ve **lojistik regresyon**. **Gerekçe:** Veri tablo biçimindedir (seyrek metin değil), sayısal ve kategorik sütunlar karışıktır. İki model de her başvuru için bir **olasılık** üretir; e1'in eşik taraması bu olasılığa dayanır. İkisi de açıklanabilirdir: ağaç her dalı bir kural cümlesine, lojistik regresyon her özelliği bir risk yönüne ve büyüklüğüne çevirir. Karar ağacı dersin kapsamındadır (Hafta 6–7); lojistik regresyon Hafta 1–10 notlarında işlenmedi, ancak yönerge açıklanabilir model için lojistik regresyon katsayılarını açıkça anar; modelin çalışma biçimi defterde (bölüm B10) açıklandı. **Neden diğerleri değil:** Naive Bayes sütunları bağımsız varsayar (süre–tutar 0,62); rastgele ormanın red gerekçesi üretmesi zordur; SVM ve yapay sinir ağı ders kapsamı dışındadır.")
 H2("5.2 Hiperparametre seçimi")
 P("Yalnızca eğitim kümesinde, **5 katlı tabakalı çapraz doğrulama** (her doğrulama katmanında 160 başvuru, 48 kötü) ve **GridSearchCV** ile; ölçüt **ROC AUC**. Ağaçta derinlik 2–6 × yaprakta en az 10 / 20 / 40 kişi; lojistik regresyonda C = 0,01 / 0,1 / 1 / 10 denendi. **Neden ROC AUC:** iş iki adıma ayrıldı — bu aşamada model başvuruları riske göre doğru **sıralamalı**; sıralamanın **nereden kesileceği** (eşik) Bölüm 6'da maliyete göre seçilir. **Neden 10 kat değil:** her katmanda yalnızca ≈ 24 kötü kalırdı. 6'dan derin ağaç okunabilir olmaktan çıkacağı için denenmedi.")
 T(["Model", "En iyi ayar", "CV ROC AUC (ort. ± std)", "Not"],
@@ -520,9 +522,9 @@ M(["Hofmann, H. (1994). Statlog (German Credit Data). UCI Machine Learning Repos
    "Pedregosa, F. vd. (2011). Scikit-learn: Machine Learning in Python. Journal of Machine Learning Research, 12, 2825–2830.",
    "BSM 429 Veri Madenciliği ders notları, Hafta 1–10 (2026) ve Dönem Projesi Yönerge ve Katalog."], sola=True)
 H1("Teslim dosyaları")
+P("GitHub deposu: https://github.com/SelimAltn/BSM429-e1-kredi-skorlama · Colab: https://colab.research.google.com/github/SelimAltn/BSM429-e1-kredi-skorlama/blob/main/notebooks/BSM429_e1_Proje.ipynb", hiza="sol", boyut=9.5)
 T(["Dosya", "İçerik"],
-  [["notebooks/BSM429_e1_Adim1_2.ipynb", "Adım 1–2: veri yükleme, sözlük, EDA, veri kalitesi"],
-   ["notebooks/BSM429_e1_Adim3_ve_sonrasi.ipynb", "Adım 3–9: ön işleme, modeller, e1 değerlendirmesi, kümeleme, anomali, etik"],
+  [["notebooks/BSM429_e1_Proje.ipynb", "Adım 1–9'un tüm kodu; baştan sona tek seferde çalışır (Bölüm A: Adım 1–2, Bölüm B: Adım 3–9)"],
    ["powerbi/BSM429_e1_OLAP.pbix", "Adım 4: OLAP / pivot raporu"],
    ["rapor/BSM429_e1_Rapor.pdf", "Bu rapor"]],
   [7.6, 8.8], boyut=9)
