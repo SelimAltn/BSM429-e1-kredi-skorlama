@@ -1,0 +1,17 @@
+# Kişisel çalışma notları ve ders materyali (depoya girmez)
+CLAUDE.md
+README_AR.md
+ders notlari/
+yonerge/
+docs/*
+!docs/01_kararlar.md
+ekran_goruntuleri/onay_maili.png
+notebooks/*.md
+powerbi/*.md
+
+# Üretilen / geçici dosyalar
+rapor/gorseller/
+.ipynb_checkpoints/
+__pycache__/
+~$*
+.claude/
