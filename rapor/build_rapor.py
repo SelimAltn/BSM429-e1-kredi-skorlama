@@ -188,22 +188,22 @@ for tip, metin in [("begin", None), (None, "PAGE"), ("end", None)]:
     r._r.append(e)
 sec.different_first_page_header_footer = True
 
-# ================================================================ KAPAK
-for _ in range(3):
-    doc.add_paragraph()
-P("Sakarya Üniversitesi · Bilgisayar Mühendisliği Bölümü", "orta", 12)
-P("**BSM 429 Veri Madenciliği — Dönem Projesi**", "orta", 14)
-doc.add_paragraph()
-P("**Kredi Skorlama ve Risk**", "orta", 22)
-P("**Varyant e1 · Maliyet Duyarlı Karar**", "orta", 16)
-P("UCI Statlog German Credit verisiyle, veri belgesindeki 5:1 maliyet matrisine göre kredi kararı", "orta", 11.5, italik=True)
-for _ in range(4):
-    doc.add_paragraph()
-P("**Proje Raporu**", "orta", 13)
-doc.add_paragraph()
-P("Selim Altın (G231210558) · Bilal Alsayad (G221210552)", "orta", 12)
-P("Ders sorumlusu: Dr. Öğr. Üyesi Sümeyye Kaynak · Proje sorumlusu: Arş. Gör. Yusuf Özaslan", "orta", 10.5)
-P("Aralık 2026", "orta", 11)
+# ================================================================ KAPAK (bölümün rapor kapağı biçiminde)
+def K(metin, boyut=12, kalin=True, sonra=0, once=0):
+    p = doc.add_paragraph(); p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+    p.paragraph_format.space_after = Pt(sonra); p.paragraph_format.space_before = Pt(once)
+    p.paragraph_format.line_spacing = 1.0
+    r = p.add_run(metin); r.bold = kalin; r.font.size = Pt(boyut); r.font.name = "Times New Roman"
+    r._element.rPr.rFonts.set(qn("w:eastAsia"), "Times New Roman")
+    return p
+lp = doc.add_paragraph(); lp.alignment = WD_ALIGN_PARAGRAPH.CENTER; lp.paragraph_format.space_before = Pt(12)
+lp.add_run().add_picture(os.path.join(BURADA, "sau_logo.png"), width=Cm(3.15))
+K("T.C.", 14, once=14); K("SAKARYA ÜNİVERSİTESİ", 14); K("BİLGİSAYAR VE BİLİŞİM BİLİMLERİ FAKÜLTESİ", 14); K("BİLGİSAYAR MÜHENDİSLİĞİ BÖLÜMÜ", 14)
+K("BSM 429 VERİ MADENCİLİĞİ", 14, once=54, sonra=8); K("DÖNEM PROJESİ RAPORU", 13)
+K("KREDİ SKORLAMA VE RİSK:", 16, once=56); K("VERİ BELGESİNDEKİ 5:1 MALİYET MATRİSİYLE", 16); K("MALİYET DUYARLI KREDİ KARARI (e1)", 16)
+K("HAZIRLAYANLAR", 12, once=60, sonra=6); K("Selim ALTIN – G231210558", 12, False); K("Bilal ALSAYAD – G221210552", 12, False)
+K("DERS SORUMLUSU", 12, once=18, sonra=6); K("Dr. Öğr. Üyesi Sümeyye KAYNAK", 12, False)
+K("SAKARYA", 12, once=60); K("ARALIK 2026", 12)
 doc.add_paragraph().add_run().add_break(WD_BREAK.PAGE)
 
 # ================================================================ ÖZET + İÇİNDEKİLER

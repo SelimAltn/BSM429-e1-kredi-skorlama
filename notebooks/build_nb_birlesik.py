@@ -47,6 +47,8 @@ b = B.cells[1:]
 degistir(b[0], "`RANDOM_STATE = 42`, Adım 1–2 defteriyle aynıdır", "`RANDOM_STATE = 42`, Bölüm A ile aynıdır")
 degistir(b[2], "Adım 1–2 defterindeki kodun aynısı.", "Bölüm A'daki kodun aynısı.")
 numarala(b, "B")
+degistir(b[-1], "**Sonraki adım (Adım 10):** Rapor, sunum ve teslim.",
+         "**Defterin sonu.** Adım 10 (rapor ve sunum) ayrı dosyalardadır: `rapor/BSM429_e1_Rapor.pdf` ve sunum dosyası.")
 
 # ---------------------------------------------------------------- başlıklar
 baslik = nbf.v4.new_markdown_cell("""# BSM 429 Veri Madenciliği — Dönem Projesi
