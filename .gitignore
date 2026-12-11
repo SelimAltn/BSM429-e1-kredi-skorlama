@@ -15,3 +15,6 @@ rapor/gorseller/
 __pycache__/
 ~$*
 .claude/
+sunum/*.md
+sunum/png/
+sunum/gorseller/

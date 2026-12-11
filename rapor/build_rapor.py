@@ -508,13 +508,14 @@ M(["**Verinin kodlaması.** Başvuruların %10'u kendi içinde çelişiyor ve ve
 
 # ================================================================ NOTLAR
 H1("Grup içi iş bölümü")
-P("Hazırlık ve iş problemi (Adım 1) ile ilk veri incelemesi defteri Selim Altın tarafından yürütüldü. 7 Aralık 2026'dan itibaren Adım 2–10 Selim Altın ve Bilal Alsayad tarafından çevrim içi ortak toplantılarda birlikte yürütüldü; kararlar birlikte verildi ve bir karar kaydında (karar + gerekçe + tarih) tutuldu.")
+P("**Adım 1–5** (iş problemi, veri anlayışı, ön işleme, OLAP / pivot, sınıflandırma): **Selim Altın**. **Adım 6–10** (değerlendirme ve e1 çözümleri, kümeleme, anomali tespiti, etik, sunum bölümü): **Bilal Alsayad**. Kararlar ortak toplantılarda birlikte tartışılıp verildi ve karar kaydında (karar + gerekçe + tarih) tutuldu. Sunumda her üye kendi adımlarını anlatır.")
 H1("Yapay zekâ kullanım notu")
-P("Projede Anthropic'in **Claude** asistanı kullanıldı (Ekim–Kasım 2026'da claude.ai, Aralık 2026'da Claude Code).", sonra=2)
-M(["**Hangi aşamada, ne için:** konu seçimi ve onay e-postası taslağı; çalışma planı; iki defterin ve rapor üreticisinin **kodunun tamamı**; Power BI için veri dosyası ve kurulum adımları (asistan, ekibin bilgisayarında ekran kontrolüyle adımları uyguladı); her karar için seçeneklerin ve sayısal kanıtların hazırlanması; aşama alt raporlarının ve bu raporun taslağı; kararların ders notlarıyla karşılaştırılması; defterin hücre hücre açıklaması.",
-   "**Kararlar:** grup tarafından verildi; asistan seçenekleri ve kanıtları sundu. Bazı kararlarda grup asistanın önerisini benimsedi: taksit oranı ve ikamet süresinin sayısal kodlanması, sınıf ağırlığı ve ağırlık + eşik denemeleri, kümeleme kararlarının tamamı ve etik incelemesinin kapsamı. Bu kararlar karar kaydında ayrıca işaretlidir.",
-   "**Asistanın hataları ve düzeltmeler:** kararlar ders notlarıyla karşılaştırıldığında dört düzeltme yapıldı: veri kalitesi boyutları ders listesine göre yeniden yazıldı; lojistik regresyonun ders kapsamında olduğu yönündeki yanlış ifade düzeltildi; sıralı sütunlarda ders kuralından sapmanın gerekçesi eklendi; değerlendirme tablosuna katman ortalaması ± standart sapma ve seçicilik eklendi. Test sonucu ve kazanan bu düzeltmelerden etkilenmedi.",
-   "**Sızıntı kontrolü:** asistana baştan sızıntı kuralları verildi (önce bölme, tüm ön işleme Pipeline içinde, eşik OOF'ta, test bir kez). Defterde eğitim–test ayrıklığı ve hassas sütunların model girdisinde olmadığı otomatik olarak kontrol edilir; test kümesi tek bir hücrede kullanılır."])
+P("Projede Anthropic'in **Claude** asistanından şu işlerde yardım alındı:", sonra=2)
+M(["Konu seçimi ve çalışma planı",
+   "Kod yazımı",
+   "Power BI veri dosyasının hazırlanması",
+   "Alt raporların ve bu raporun taslakları",
+   "Alınan kararların doğrulanması ve ders notlarıyla karşılaştırılması"])
 H1("Kaynaklar")
 M(["Hofmann, H. (1994). Statlog (German Credit Data). UCI Machine Learning Repository. https://archive.ics.uci.edu/dataset/144/statlog+german+credit+data (veri belgesi: german.doc).",
    "Grömping, U. (2019). South German Credit Data: Correcting a Widely Used Data Set. Report 4/2019, Beuth University of Applied Sciences Berlin; UCI South German Credit: https://archive.ics.uci.edu/dataset/522/south+german+credit",

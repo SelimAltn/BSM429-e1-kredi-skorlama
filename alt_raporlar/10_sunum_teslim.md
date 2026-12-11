@@ -1,5 +1,15 @@
 # Aşama 10 — Rapor, Sunum ve Teslim
 
+## Alınan kararlar
+
+### K53 — Sunum biçimi (karar 10.1)
+- **Karar:** Sunum slaytla yapılır (PowerPoint); her slaytta bir görsel ve kısa metin, altında konuşma notu.
+- **Tarih:** 11.12.2026
+
+### K54 — Sunumda iş bölümü (karar 10.2)
+- **Karar:** Adım 1–5'i Selim Altın, Adım 6–10'u Bilal Alsayad sunar. Raporun "Grup içi iş bölümü" notu da bu bölüşüme göre yazıldı.
+- **Tarih:** 11.12.2026
+
 ## Yapılan işler
 
 ### Proje raporu (11.12.2026)
@@ -30,3 +40,9 @@
 - Depoya girmeyenler (`.gitignore`): kişisel çalışma notları, ders notları ve yönerge PDF'i, onay e-postası görüntüsü, Arapça açıklama rehberleri.
 - Colab bağlantısı (giriş yapmadan erişilebildiği kontrol edildi): https://colab.research.google.com/github/SelimAltn/BSM429-e1-kredi-skorlama/blob/main/notebooks/BSM429_e1_Proje.ipynb
 - Rapordaki teslim dosyaları tablosu ve defter bölüm göndermeleri birleşik deftere göre güncellendi.
+
+### Sunum (11.12.2026)
+- Dosya: `sunum/BSM429_e1_Sunum.pptx` (14 slayt, 16:9; üretici `sunum/build_sunum.py`, görseller defterden ve `ekran_goruntuleri/` klasöründen). Her slaytın altında kısa Türkçe konuşma notu var.
+- Slaytlar: 1 kapak · 2 iş problemi (5:1 maliyet, hedef) · 3 veri · 4 veri kalitesi · 5 ön işleme ve sızıntı önlemi · 6 Power BI pivot · 7 modeller (ağaç kuralı, LR katsayısı) — **Selim Altın**; 8 e1 eşik × maliyet ve üç çözüm · 9 test sonucu · 10 kümeleme · 11 anomali · 12 etik (vekil testi, yaş grupları, red cümlesi) · 13 neye güvenmiyoruz · 14 teşekkür — **Bilal Alsayad**.
+- Slaytlar PowerPoint ile açılıp görüntüye aktarıldı ve tek tek kontrol edildi.
+- Rapordaki "Grup içi iş bölümü" notu K54'e göre güncellendi; rapor yeniden üretildi (18 sayfa).

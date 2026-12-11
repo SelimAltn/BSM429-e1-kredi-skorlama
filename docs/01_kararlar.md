@@ -56,6 +56,8 @@
 | K50 (9.3) | Grup analizi **eğitimde, kazananın OOF kararlarıyla** (800); test kullanılmaz | Test bir kez kullanıldı (K42); testte 25 yaş ve altı yalnızca 44 kişi (20 kötü) → oranlar güvenilmez. OOF her kişi için modelin görmediği tahmindir. (Öneri benimsendi) | 11.12.2026 |
 | K51 (9.4) | **Cinsiyet ve yabancı işçi incelenmez**, gerekçe yazılır | Cinsiyet medeni durum kodundan güvenilir çıkarılamaz (UCI 2019; K47) → yanlış gruplar. "Yabancı işçi değil" eğitimde 31 kişi. (Öneri benimsendi) | 11.12.2026 |
 | K52 (9.5) | Red gerekçesi **kazanan lojistik regresyondan**: kişinin kendi özelliklerinden riske en çok katkı yapan 3 tanesi; eğitimden 3 örnek | Kararı veren model bu; ağaç kuralı kazananın kararını açıklamaz. LR katkısı (katsayı × ortalamadan fark) doğrudan okunur. Test kullanılmaz. (Öneri benimsendi) | 11.12.2026 |
+| K53 (10.1) | Sunum **slaytla** (PowerPoint, 14 slayt; her slaytta bir görsel ve kısa metin, altında konuşma notu) | Grup asistanın önerisine itiraz etmedi | 11.12.2026 |
+| K54 (10.2) | Sunumda ve raporun iş bölümü notunda: **Adım 1–5 Selim Altın, Adım 6–10 Bilal Alsayad** | Grubun seçimi | 11.12.2026 |
 | K7 (0.2) | Son rapor Word'de | — (ayrıntılı gerekçe gerekmiyor) | 02.12.2026 |
 | K8 (0.3, kısmi) | Aşama 0–1'i Selim yürütür; kalan iş bölümü sonra | — | 02.12.2026 |
 | K9 (0.4) | Alt raporlar (`alt_raporlar/`) Türkçe | Son rapor Türkçe; metin doğrudan aktarılabilir | 02.12.2026 |
@@ -131,5 +133,5 @@
 | 9.5 | Red gerekçesi | — | ✅ K52 |
 
 ### Aşama 10 — Sunum
-| 10.1 | Biçim | slayt / rapordan doğrudan | bekliyor |
-| 10.2 | Kim hangi bölümü sunar | — | bekliyor |
+| 10.1 | Biçim | — | ✅ K53 (slayt) |
+| 10.2 | Kim hangi bölümü sunar | — | ✅ K54 (Selim 1–5, Bilal 6–10) |
