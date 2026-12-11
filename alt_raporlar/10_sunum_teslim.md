@@ -25,8 +25,8 @@
 - Defter baştan sona hatasız çalıştırıldı (yerel ortam). Ayrıca yerel veri dosyası olmayan ayrı bir klasörde, en yeni kütüphanelerle (scikit-learn 1.10.0, pandas 3.1.2, numpy 2.5.5) çalıştırıldı: hata yok, veri UCI'dan okundu ve tüm çıktılar yerel çalıştırmayla birebir aynı. (Yalnızca scikit-learn 1.10'un `C` parametresi için ileriye dönük bir uyarısı görüldü.)
 
 ### GitHub deposu (11.12.2026)
-- Depo: https://github.com/SelimAltn/BSM429-e1-kredi-skorlama — şimdilik **özel** (K10).
+- Depo: https://github.com/SelimAltn/BSM429-e1-kredi-skorlama — önce özel olarak açıldı; grubun onayıyla 11.12.2026'da **herkese açık** yapıldı (K10). Yayından önce depodaki dosyalar kişisel bilgi (e-posta adresi, yerel dosya yolu) için tarandı; bulunmadı.
 - Depoya girenler: defterler ve üretici betikler, veri, alt raporlar, karar kaydı, grafikler, Power BI dosyaları, rapor, `README.md`.
 - Depoya girmeyenler (`.gitignore`): kişisel çalışma notları, ders notları ve yönerge PDF'i, onay e-postası görüntüsü, Arapça açıklama rehberleri.
-- Colab bağlantısı (depo herkese açık olunca çalışır): https://colab.research.google.com/github/SelimAltn/BSM429-e1-kredi-skorlama/blob/main/notebooks/BSM429_e1_Proje.ipynb
+- Colab bağlantısı (giriş yapmadan erişilebildiği kontrol edildi): https://colab.research.google.com/github/SelimAltn/BSM429-e1-kredi-skorlama/blob/main/notebooks/BSM429_e1_Proje.ipynb
 - Rapordaki teslim dosyaları tablosu ve defter bölüm göndermeleri birleşik deftere göre güncellendi.
